@@ -6,4 +6,6 @@ If you are using `web3swift` in your app or know of an app that uses it, please 
 * [GeoChain](https://github.com/awallish/GeoChain)
 * [NewHorizonLabs/TRX-Wallet](https://github.com/NewHorizonLabs/TRX-Wallet)
 * [SteadyAction/EtherWalletKit](https://github.com/SteadyAction/EtherWalletKit)
-* [YOUR APP _can be there_ (Click me!)](https://github.com/BANKEX/web3swift/wiki/Apps-using-web3swift/_edit) :wink:
+* [MatterInc](https://github.com/matterinc/web3swift)
+* [YOUR APP _can be there_ (Click me!)](https://github.com/BANKEX/web3swift/wiki/Apps-using-web3swift/_edit) 
+:wink:
